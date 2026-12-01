@@ -9,7 +9,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.21.7
 	github.com/aws/aws-sdk-go-v2/service/sso v1.39.8
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.8
-	github.com/aws/smithy-go v1.28.12
+	github.com/aws/smithy-go v1.28.13
 	github.com/stretchr/testify v1.12.1
 )
 
